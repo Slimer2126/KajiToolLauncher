@@ -1,9 +1,9 @@
 # KajiToolLauncher
 起動時にアップデートをチェックし、その後鍛冶職人ツール.exeを起動します
 
-# 注意
-v1.2.0以下のバージョンを持っている方は、「鍛冶職人ツール.exe」があるフォルダに解凍したものすべてを移動かコピーしてください。
+# 使い方と注意
+KajiTool_Launcher.exeを実行すると、鍛冶職人ツール.exeがダウンロードされます。
 
-最終的に鍛冶職人ツール.exeとKajiTool_Launcher.exeが同じフォルダにあれば大丈夫です
+鍛冶職人ツールのv1.2.0以下を持っていた方は、Setting.jsonとItems.jsonを解凍後のフォルダに配置しなおしてください。
 
-v1.2.0以下のバージョンを持っていない方は、解凍後KajiTool_Launcher.exeを実行すれば鍛冶職人ツール.exeもダウンロードされます。
+以降このLauncherのアップデートがあった場合は、古いフォルダにあるKajiTool_Launcher.exeとKajiTool_Launcher.exe.configを新しいものに置き換えるだけで大丈夫です。
